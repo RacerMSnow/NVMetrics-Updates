@@ -5,5 +5,14 @@
     <link>https://github.com/RacerMSnow/NVMetrics-Updates</link>
     <description>Updates for NVMetrics.</description>
     <language>en</language>
+    <item>
+      <title>NVMetrics 1.3 (202611301344)</title>
+      <pubDate>Mon, 30 Nov 2026 13:48:59 +0000</pubDate>
+      <sparkle:version>202611301344</sparkle:version>
+      <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<ul><li>License, privacy and acknowledgements: NVMetrics now comes with a License Agreement, a Privacy Policy and the open-source licenses it uses. It has no accounts, analytics or tracking: your results stay on your Mac.</li><li>Clearer reports and safer alerts: Every report now says what its results do and don't claim. Phone alerts warn when an ntfy topic is easy to guess, so others can't read your messages.</li></ul>]]></description>
+      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.3-202611301344/NVMetrics-1.3-202611301344.zip" type="application/octet-stream" sparkle:edSignature="YOkXlr4is5NfuXtDABmGj5BLj+0H2J/tbFYW94NHJkLn+hlqfEuvAkkYWIDxftSKxbBXHrYHaqNNhNhzf1hEBA==" length="16714806" />
+    </item>
   </channel>
 </rss>
