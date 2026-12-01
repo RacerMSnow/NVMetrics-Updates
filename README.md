@@ -1,9 +1,22 @@
-# NVMetrics updates
+# NVMetrics for macOS
 
-Compiled, notarized builds of NVMetrics and the update feed (`appcast.xml`) that installed copies of
-the app check. The source code is not here.
+NVMetrics tests SSD and enclosure performance and records throughput and temperature during a run.
+It requires macOS 15 or later and supports Apple silicon and Intel Macs.
 
-- Every build is signed with Apple Developer ID, notarized by Apple, and its zip is signed with an
-  EdDSA key; the app refuses any update whose signature doesn't match the public key built into it.
-- Installed copies check once a day (Settings ▸ Updates, or NVMetrics ▸ Check for Updates…).
-- Files here are published by the maintainer's `publish-update.sh`; please don't edit them by hand.
+## Download NVMetrics 1.5
+
+Get the DMG from the [latest macOS release](https://github.com/RacerMSnow/NVMetrics-Updates/releases/latest).
+Open the DMG and drag **NVMetrics** into **Applications**. Existing installations can update from
+**NVMetrics ▸ Check for Updates…**.
+
+- The first-launch welcome puts the License Agreement, Privacy Policy and Acknowledgements together.
+  The illustrated tutorial opens after you accept the agreement.
+- After upgrading to 1.5, the ten-page tutorial opens once and What's New includes the 1.4 feature
+  tour. You can revisit both from Help.
+- Format Comparison verifies the target before each erase. Copy tests clean up their own workspaces,
+  and capacity checks report paths left behind if cleanup fails.
+- History validates imported measurements, and CSV exports protect text fields in spreadsheets.
+
+This repository hosts the compiled releases and the `appcast.xml` update feed. The app and DMG
+are signed with Apple Developer ID and notarized by Apple. Sparkle also checks the EdDSA
+signature of the update ZIP before installing it.
