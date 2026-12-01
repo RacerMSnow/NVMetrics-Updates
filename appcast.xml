@@ -6,13 +6,13 @@
     <description>Updates for NVMetrics.</description>
     <language>en</language>
     <item>
-      <title>NVMetrics 1.4 (202611301905)</title>
-      <pubDate>Mon, 30 Nov 2026 19:11:42 +0000</pubDate>
-      <sparkle:version>202611301905</sparkle:version>
-      <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+      <title>NVMetrics 1.5 (202612010019)</title>
+      <pubDate>Tue, 01 Dec 2026 00:26:54 +0000</pubDate>
+      <sparkle:version>202612010019</sparkle:version>
+      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Follow a test from another Mac, with labelled temperature probes: A stress test can now write its samples CSV while it runs, a row every second, in your automatic-export folder. Put that folder on a shared drive to watch a long run from another computer. Up to eight USB temperature probes (PCsensor TEMPer, a serial thermocouple or Yoctopuce), each labelled, such as the room, the enclosure's shell and the SSD itself, are logged next to the drive's own temperature: a line each on the chart, a CSV column each, and their peak and average in the report. A Room probe also gives the room temperature.</li><li>Pass/fail limits per product: Set the numbers every unit of a product must meet, such as a maximum temperature, no slowdown within 30 mins or a minimum sustained speed. Each unit gets a pass or fail with the reasons, next to its golden reference check and in its report.</li><li>Unit QA over time: Charts show every unit by its test date, coloured by firmware, with the golden reference and limits as lines, so a change between production lots stands out. Export a QA report PDF for a whole batch, and Compare lists each unit's verdicts.</li><li>Spot check, surface scan and a hub of drives at once: The fake-capacity check adds a spot check that samples the free space, its very end included, instead of filling it: minutes instead of hours, though only the full check is proof. The new surface scan reads a whole disk, read-only, and maps unreadable and slow areas. Multiple Drives can check every ticked drive at once, with one summary of which are genuine or fake. Phone alerts now cover capacity checks, a warning shows when drives share a bus-powered hub, and 30 USB enclosure chips are recognised, up from 16.</li></ul>]]></description>
-      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.4-202611301905/NVMetrics-1.4-202611301905.zip" type="application/octet-stream" sparkle:edSignature="YUwQ64b3peVOG8PZjJ8Dqh0+PMJu7Nx9tGH2fTO0uqBY8aTsOnhAQCFOU7zRktJ0XTWoaKQE6ByGPVN2WEegBg==" length="18441038" />
+      <description><![CDATA[<ul><li>A clearer first-launch welcome: The welcome sheet puts the License Agreement, Privacy Policy and Acknowledgements in one place. The tutorial follows after you accept the agreement.</li><li>The tutorial returns: The ten-page tutorial opens again once after updating to 1.5. What's New then includes the 1.4 feature tour, in case you missed it.</li><li>Safer formatting and test-file cleanup: Format Comparison requires a verified media ID for every erase. Copy tests clean up only their own files, and capacity checks show where files remain if cleanup fails.</li><li>More reliable History and exports: History saves, edits and deletions in order and rejects invalid imported measurements. Spreadsheet exports protect text fields, and average stress-test latency is weighted by completed operations.</li></ul>]]></description>
+      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.5-202612010019/NVMetrics-1.5-202612010019.zip" type="application/octet-stream" sparkle:edSignature="thuHVob64ghfP8w7PKABTgjso+W5la6ICZbhwUZf39OL3Xp5qeOzCfvtkPwNZQpYSc00wBrZ9aU5nCyW9faWDg==" length="18552029" />
     </item>
   </channel>
 </rss>
