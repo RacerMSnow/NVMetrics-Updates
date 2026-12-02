@@ -1,18 +1,22 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>NVMetrics</title>
     <link>https://github.com/RacerMSnow/NVMetrics-Updates</link>
     <description>Updates for NVMetrics.</description>
     <language>en</language>
     <item>
-      <title>NVMetrics 1.5 (202612010019)</title>
-      <pubDate>Tue, 01 Dec 2026 00:26:54 +0000</pubDate>
-      <sparkle:version>202612010019</sparkle:version>
-      <sparkle:shortVersionString>1.5</sparkle:shortVersionString>
+      <title>NVMetrics 1.6 (202612020555)</title>
+      <pubDate>Wed, 02 Dec 2026 06:03:08 +0000</pubDate>
+      <sparkle:version>202612020555</sparkle:version>
+      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>A clearer first-launch welcome: The welcome sheet puts the License Agreement, Privacy Policy and Acknowledgements in one place. The tutorial follows after you accept the agreement.</li><li>The tutorial returns: The ten-page tutorial opens again once after updating to 1.5. What's New then includes the 1.4 feature tour, in case you missed it.</li><li>Safer formatting and test-file cleanup: Format Comparison requires a verified media ID for every erase. Copy tests clean up only their own files, and capacity checks show where files remain if cleanup fails.</li><li>More reliable History and exports: History saves, edits and deletions in order and rejects invalid imported measurements. Spreadsheet exports protect text fields, and average stress-test latency is weighted by completed operations.</li></ul>]]></description>
-      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.5-202612010019/NVMetrics-1.5-202612010019.zip" type="application/octet-stream" sparkle:edSignature="thuHVob64ghfP8w7PKABTgjso+W5la6ICZbhwUZf39OL3Xp5qeOzCfvtkPwNZQpYSc00wBrZ9aU5nCyW9faWDg==" length="18552029" />
+      <description><![CDATA[<ul><li>Stop asks first, and runs say when they end: Stopping a stress test, benchmark, check or scan asks first, with Keep Running as the default. Stress tests and benchmarks show about how long is left and when they'll finish.</li><li>Undo in History, and busy drives marked: Deleted runs go to the Trash, and Edit ▸ Undo brings them back; the Delete key works too. History is now ⌘Y and the drive tabs ⌘1 to ⌘8. The sidebar marks a drive during any kind of run, not only stress tests.</li><li>More accurate results: Unit QA's random 4K test runs at queue depth 1 (QD1 columns in CSV exports), and a benchmark stopped at the temperature limit counts as failed. Stress-test samples stay a second apart while SMART reads are slow, and a capacity check on a drive that stops responding ends after 3 mins as a drive error. On exFAT drives, capacity checks and copy tests read their files back and delete them again, and test files left by a forced quit are cleaned up. A drive unplugged minutes after an eject counts as an eject, not a dropout.</li><li>Safer, smoother, easier to read: Nothing runs before the License Agreement is accepted. smartctl paths are confirmed and checked, and a format comparison checks the disk again before its final format. Long event logs show the newest 200 events, the Multiple Drives chart redraws once a second, charts have VoiceOver summaries, and import errors say what's wrong.</li></ul>]]></description>
+      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.6-202612020555/NVMetrics-1.6-202612020555.zip" type="application/octet-stream" sparkle:edSignature="PZQUIz0vBDYL0A/rnyQDEBYygu0oAScbiv91pEDnTnGniHiB8FaCLigfzbdgmQIo6yzQL3w+uOGQkaNxbeoFBg==" length="19038398"></enclosure>
     </item>
   </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: X9VmUVf4rqYGuiGX4CUcxOweB2yKV2r+EFggqNgbE5VjYgTEtNriXg3v0g6htu1i/di7HrYuB+T3IGLWyAaWCA==
+length: 2698
+-->
