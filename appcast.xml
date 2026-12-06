@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NVMetrics.</description>
     <language>en</language>
     <item>
-      <title>NVMetrics 1.6 (202612020555)</title>
-      <pubDate>Wed, 02 Dec 2026 06:03:08 +0000</pubDate>
-      <sparkle:version>202612020555</sparkle:version>
-      <sparkle:shortVersionString>1.6</sparkle:shortVersionString>
+      <title>NVMetrics 1.7 (202612060549)</title>
+      <pubDate>Sun, 06 Dec 2026 05:55:25 +0000</pubDate>
+      <sparkle:version>202612060549</sparkle:version>
+      <sparkle:shortVersionString>1.7</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Stop asks first, and runs say when they end: Stopping a stress test, benchmark, check or scan asks first, with Keep Running as the default. Stress tests and benchmarks show about how long is left and when they'll finish.</li><li>Undo in History, and busy drives marked: Deleted runs go to the Trash, and Edit ▸ Undo brings them back; the Delete key works too. History is now ⌘Y and the drive tabs ⌘1 to ⌘8. The sidebar marks a drive during any kind of run, not only stress tests.</li><li>More accurate results: Unit QA's random 4K test runs at queue depth 1 (QD1 columns in CSV exports), and a benchmark stopped at the temperature limit counts as failed. Stress-test samples stay a second apart while SMART reads are slow, and a capacity check on a drive that stops responding ends after 3 mins as a drive error. On exFAT drives, capacity checks and copy tests read their files back and delete them again, and test files left by a forced quit are cleaned up. A drive unplugged minutes after an eject counts as an eject, not a dropout.</li><li>Safer, smoother, easier to read: Nothing runs before the License Agreement is accepted. smartctl paths are confirmed and checked, and a format comparison checks the disk again before its final format. Long event logs show the newest 200 events, the Multiple Drives chart redraws once a second, charts have VoiceOver summaries, and import errors say what's wrong.</li></ul>]]></description>
-      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.6-202612020555/NVMetrics-1.6-202612020555.zip" type="application/octet-stream" sparkle:edSignature="PZQUIz0vBDYL0A/rnyQDEBYygu0oAScbiv91pEDnTnGniHiB8FaCLigfzbdgmQIo6yzQL3w+uOGQkaNxbeoFBg==" length="19038398"></enclosure>
+      <description><![CDATA[<ul><li>Open a transfer file on this Mac: Import from Another Computer opens the zip that Move to Another Computer makes on another Mac or a Windows PC. Runs, protocols and test queues this Mac doesn't have yet are added; your settings and golden references change only if you tick them.</li><li>Safer on your drives: A test file left on a drive that was unplugged mid-run is deleted when the drive is back, and one you chose to keep stays. Checks read the free space when they start. No run starts on a drive that a stability check or a file transfer is using, or that was unplugged. Format Comparison refuses a disk with an APFS partition macOS can't read. Reset Counter on the Stability tab starts a drive's dropout count again from zero after you fix a cable.</li><li>Truer results: The units report says when limits couldn't be confirmed instead of All units pass. Stop during cooldown keeps a completed run completed, and written data is read back after Stop too. TRIM and Available Spare read correctly, and failure alerts always reach your phone.</li><li>Steadier benchmarks, cleaner exports: Big transfer sizes on SD cards and USB sticks are timed until they finish instead of reading 0 MB/s, and an SLC recovery check that finds no cache stops after seconds. File Transfer rests before every repeat. Unit QA keeps each stress workload apart, sample CSVs use your probes' names, serial numbers such as 0004 keep their zeros, and Excel opens History and Units CSVs with Chinese names intact.</li></ul>]]></description>
+      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.7-202612060549/NVMetrics-1.7-202612060549.zip" type="application/octet-stream" sparkle:edSignature="1JH/yj8yJYhwW1kpT20/IpvjL5ELX3H5nTsunpR3k4Dws6knqPsYjGvugS07EPVQMf2NZzrEKPgZwTlVOoTqBw==" length="19270627"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: X9VmUVf4rqYGuiGX4CUcxOweB2yKV2r+EFggqNgbE5VjYgTEtNriXg3v0g6htu1i/di7HrYuB+T3IGLWyAaWCA==
-length: 2698
+edSignature: XGqwLW4E70+owgcpf1XCgBveH3F9kKYcYZWLJ7GtM5NL0xMi6qpfljwJPjFT/3zAndD+qKTAOp1ylJ+VQ23gCQ==
+length: 2776
 -->
