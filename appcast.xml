@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NVMetrics.</description>
     <language>en</language>
     <item>
-      <title>NVMetrics 1.9 (202612180957)</title>
-      <pubDate>Fri, 18 Dec 2026 15:16:00 +0000</pubDate>
-      <sparkle:version>202612180957</sparkle:version>
-      <sparkle:shortVersionString>1.9</sparkle:shortVersionString>
+      <title>NVMetrics 1.9.1 (202612221851)</title>
+      <pubDate>Wed, 23 Dec 2026 00:05:44 +0000</pubDate>
+      <sparkle:version>202612221851</sparkle:version>
+      <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>The NVMetrics Guide: Help ▸ NVMetrics Guide (⌘?) explains every feature: what it does, how to use it and why it helps, with screenshots, numbered callouts and tips. Search finds any word and marks it on the page, and the Guide button in the toolbar opens the page about the screen you're on.</li><li>Temperature probes in every test: USB temperature probes are now read in benchmarks, capacity checks, surface scans and Multiple Drives, not only in stress tests. Give a probe a drive in Settings ▸ Temperature Probes and only that drive's tests record it; a Room probe stays with every drive. The Probes button, at the top of a drive's page or in the toolbar, shows each probe's reading now and over the last two minutes. With a Room probe, a test no longer asks for the room temperature.</li><li>A short setup to start with: A new installation now starts with four short steps after the License Agreement: what tests do to drives and what they leave alone, with the drives connected now; your temperature probes, read live; the temperature limit new stress tests start with; and phone alerts with a test message. Open it any time to check or change these. Multiple Drives and a test queue's stress presets now start each drive at your default temperature limit too (lower for drive types with a lower safe limit), and keep a limit on for drives that report their temperature even when the default is off.</li><li>Show Me How: Every drive tab, Multiple Drives and History (with Compare and Units) has a step-by-step walk-through over the real screen: the window dims and one control at a time is highlighted with a short note. Click Next, or use the arrow keys; Esc ends it. The first time you open a screen, a small note offers it.</li></ul>]]></description>
-      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.9-202612180957/NVMetrics-1.9-202612180957.zip" type="application/octet-stream" sparkle:edSignature="NP06OUTQ0fu5ZsYi22jxka2p03AqJnyCjUDloTVOhMJYNgLO2JrRzO0Qk8Auc3dRns7rV9P3OGEoR3p/rQIRCQ==" length="30493780"></enclosure>
+      <description><![CDATA[<ul><li>Time Machine backups stay safe: Tests that fill or erase a disk refuse one that holds a backup, or when NVMetrics can't tell.</li><li>Finished runs aren't lost: If one can't be saved, you can try again or export it.</li></ul>]]></description>
+      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.9.1-202612221851/NVMetrics-1.9.1-202612221851.zip" type="application/octet-stream" sparkle:edSignature="0KqZQqflkb2iUAhAsIioqGXp/w3f9JYRP9YfZdIisE/JrUOQfo1pvrh+9zH4qah1NqZJaB46GB+GyjfdzxExCA==" length="30993489"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: CyEbEZZEnyzPHfFB9xzGG/O05IxFRsocm6zKb0l5fzwwSKjKFeiiow5Ne3YDJmZhYkHDD2TEaf6gOMQdKgyWCw==
-length: 3023
+edSignature: v4bMiN7F29i/SQn5u6GFl4Tstq/IN/NyY4niiyO4O88C7y+uglTeA1aRrm8HsLX5zinh2RCOfwa+hl8rLdVnBA==
+length: 1508
 -->
