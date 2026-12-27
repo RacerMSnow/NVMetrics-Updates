@@ -3,11 +3,16 @@
 NVMetrics stress tests and benchmarks SSDs and their enclosures, and records speed and temperature during a run.
 It requires macOS 15 or later and supports Apple silicon and Intel Macs.
 
-## Download NVMetrics 1.9.1
+## Download NVMetrics 1.9.2
 
 Get the DMG from the [latest macOS release](https://github.com/RacerMSnow/NVMetrics-Updates/releases/latest).
 Open the DMG and drag **NVMetrics** into **Applications**. Existing installations can update from
 **NVMetrics ▸ Check for Updates…**.
+
+New in 1.9.2:
+
+- **Filtering History is safe again.** Setting or clearing the setup filter could quit NVMetrics, even while a
+  test was running.
 
 New in 1.9.1:
 
