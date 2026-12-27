@@ -7,16 +7,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NVMetrics.</description>
     <language>en</language>
     <item>
-      <title>NVMetrics 1.9.1 (202612221851)</title>
-      <pubDate>Wed, 23 Dec 2026 00:05:44 +0000</pubDate>
-      <sparkle:version>202612221851</sparkle:version>
-      <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+      <title>NVMetrics 1.9.2 (202612270513)</title>
+      <pubDate>Sun, 27 Dec 2026 10:28:21 +0000</pubDate>
+      <sparkle:version>202612270513</sparkle:version>
+      <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description><![CDATA[<ul><li>Time Machine backups stay safe: Tests that fill or erase a disk refuse one that holds a backup, or when NVMetrics can't tell.</li><li>Finished runs aren't lost: If one can't be saved, you can try again or export it.</li></ul>]]></description>
-      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.9.1-202612221851/NVMetrics-1.9.1-202612221851.zip" type="application/octet-stream" sparkle:edSignature="0KqZQqflkb2iUAhAsIioqGXp/w3f9JYRP9YfZdIisE/JrUOQfo1pvrh+9zH4qah1NqZJaB46GB+GyjfdzxExCA==" length="30993489"></enclosure>
+      <description><![CDATA[<ul><li>Filtering History is safe again: Setting or clearing the setup filter could quit NVMetrics, even while a test was running.</li></ul>]]></description>
+      <enclosure url="https://github.com/RacerMSnow/NVMetrics-Updates/releases/download/v1.9.2-202612270513/NVMetrics-1.9.2-202612270513.zip" type="application/octet-stream" sparkle:edSignature="t3MsoZuMX1C6fqo4AKWpgR/TZ0Le9rv8Dli2GfNQG1B/F1B7syDtVL7B/Mq6N4ZYp/GtvhGd37/aBVPxuON5Cg==" length="30991739"></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: v4bMiN7F29i/SQn5u6GFl4Tstq/IN/NyY4niiyO4O88C7y+uglTeA1aRrm8HsLX5zinh2RCOfwa+hl8rLdVnBA==
-length: 1508
+edSignature: 2QXWrYNo88Z2PEB5LuE9PD2bX2tzN5HQ4cmO+kKX+zcNvMomUwwB6y4Wqob45nlIxQGwdJg2tOWw4/RFovE5Cw==
+length: 1415
 -->
